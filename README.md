@@ -2,7 +2,7 @@
 
 ## 📄 Descrição
 
-Simulação do processador nas arquitetura VLIW e Vetorial para soma de dois vetores armazenados na memória RAM. É feio o load, store dos valores somados.
+Simulação do processador nas arquitetura VLIW e Vetorial para soma de dois vetores armazenados na memória RAM. É feito o load, store dos valores somados.
 
 Caso queira maiores informações sobre o trabalho ou a tabela ISA (instruções) das arquiteturas, acesse [`enunciado.pdf`](enunciado.pdf)
 
@@ -16,7 +16,6 @@ Caso não possua o software, o download pode ser feito através do github oficia
 Depois de clonar e acessar o repositório, execute o arquivo `.circ`
 
 ### Caso VLIW: 
-___
 Acesse a Memória (azul) através da lupa e carregue o arquivo `codigo_vliw`. Em seguida acesse cada uma das unidades de controle (UC_L1, por exemplo) através da lupa e faça o upload do arquivo correspondente (`uc_vliw_l1`, por exemplo). 
 
 Obs: Os lanes 3 e 4 são do tipo ULA e possuem os mesmos valores para os sinais de controle, portante é o mesmo arquivo `uc_vliw_l3_l4`
@@ -28,7 +27,6 @@ Feito isso, acesse `simular` e selecione para `ativar o clock`
 É possível observar a saída acessando o mesmo lugar onde foi inserido o código na memória.
 
 ### Caso Vetorial: 
-___
 Acesse a Memória (azul) através da lupa e carregue o arquivo `codigo_vetorial`. Em seguida acesse a unidades de controle (UC verde) através da lupa e faça o upload do arquivo `uc_vetorial` 
 
 Caso esteja usando o modo rigoroso, ative o botão de `reset` e ative alguns ciclos do clock antes de iniciar a execução. 
